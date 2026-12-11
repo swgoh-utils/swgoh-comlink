@@ -35,7 +35,7 @@ services:
       <<: [*env_key_vars, *env_client_url]
       PORT: 3223
     volumes:
-      - "./statCalcData:/app/statCalcData"
+      - "statCalcData:/app/statCalcData"
     ports:
       - 3223:3223
     networks:
@@ -69,3 +69,6 @@ services:
 
 networks:
   comlink: {}
+
+volumes:
+  statCalcData:
